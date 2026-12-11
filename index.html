@@ -1208,13 +1208,13 @@
       </button>
     </div>
 
-    <!-- Players Config Bar (merve & Sabri) -->
+    <!-- Players Config Bar (sude & Sabri) -->
     <div class="panel players-config">
       <div class="player-card female">
         <div class="player-avatar">👩</div>
         <div class="player-inputs">
           <div class="player-label">Kadın Oyuncu</div>
-          <input type="text" id="femaleName" class="player-input" value="merve" placeholder="merve"
+          <input type="text" id="femaleName" class="player-input" value="sude" placeholder="sude"
             oninput="onPlayerNamesChanged()" />
         </div>
       </div>
@@ -1249,7 +1249,7 @@
               <div class="mine-p-avatar">👩</div>
               <div class="turn-badge-pill" id="mineBadgeFemale">🎯 SIRADA</div>
             </div>
-            <div class="mine-p-name" id="mineNameFemale">merve</div>
+            <div class="mine-p-name" id="mineNameFemale">sude</div>
             <div class="mine-p-score">
               <span id="mineScoreFemale">0</span>
               <span class="mine-p-score-sub">Puan</span>
@@ -1302,7 +1302,7 @@
           <div class="mine-count-pill">📦 Kalan Kutu: <span class="mine-count-val" id="mineRemainingCount"
               style="color:var(--accent-blue);">20</span>/20</div>
           <div class="mine-count-pill">🎯 Sıra: <span class="mine-count-val" id="mineCurrentTurnText"
-              style="color:var(--accent-gold);">merve</span></div>
+              style="color:var(--accent-gold);">sude</span></div>
         </div>
 
         <!-- Mayın Tarlası Grid Alanı -->
@@ -1428,7 +1428,7 @@
     // ==========================================
     function getFemaleName() {
       const el = document.getElementById('femaleName');
-      return (el && el.value.trim()) ? el.value.trim() : 'merve';
+      return (el && el.value.trim()) ? el.value.trim() : 'sude';
     }
 
     function getMaleName() {
@@ -1732,7 +1732,7 @@
       },
       {
         q: 'İkimiz bir yolculuğa çıksak en çok kim neyi yapar?',
-        opts: ['Müzik listesini Sabri yapar, merve yolu izler', 'Rotayı merve belirler, Sabri arabayı sürer', 'İkimiz de plansız akışına bırakırız', 'Sürekli durup yol üstü lezzetleri deneriz']
+        opts: ['Müzik listesini Sabri yapar, sude yolu izler', 'Rotayı sude belirler, Sabri arabayı sürer', 'İkimiz de plansız akışına bırakırız', 'Sürekli durup yol üstü lezzetleri deneriz']
       },
       {
         q: 'İlk buluşmada en unutulmaz an hangisi olurdu?',
